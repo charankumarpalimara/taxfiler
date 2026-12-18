@@ -191,7 +191,7 @@ export default function Navbar() {
             </nav>
 
             {/* CTA Buttons */}
-            <div className="hidden lg:flex items-center gap-2 xl:gap-3 font-sans shrink-0">
+            {/* <div className="hidden lg:flex items-center gap-2 xl:gap-3 font-sans shrink-0">
               {isAuthenticated ? (
                 <>
                   <button
@@ -220,7 +220,7 @@ export default function Navbar() {
                   Login / Register
                 </button>
               )}
-            </div>
+            </div> */}
 
             {/* Mobile Toggle */}
             <button
@@ -285,7 +285,7 @@ export default function Navbar() {
                 </motion.div>
               ))}
 
-              <div className="pt-6 border-t border-black/10 flex flex-col gap-4">
+              {/* <div className="pt-6 border-t border-black/10 flex flex-col gap-4">
                 {isAuthenticated ? (
                   <>
                     <button
@@ -322,7 +322,7 @@ export default function Navbar() {
                     <ChevronRight className="w-5 h-5" />
                   </button>
                 )}
-              </div>
+              </div> */}
             </div>
           </motion.div>
         )}
